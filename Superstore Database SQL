@@ -1,0 +1,18 @@
+--Write a SQL query that orders the items by price.
+SELECT item_name, price
+FROM superstore
+ORDER BY price DESC;
+
+--Write a SQL query that will show a statistic about the item prices, like a sum, average, minimum, maximum, or count.
+SELECT COUNT(item_name)
+FROM superstore;
+
+--Write a SQL query that will show a statistic about the price for items in the category of "Kitchen Supplies"
+SELECT SUM(price)
+FROM superstore
+WHERE category = 'Kitchen Supplies';
+
+--Show how many Smart LED TVs and Premium Coffee Makers are in stock and how much each costs
+SELECT item_name,stock_quantity, price
+FROM superstore
+WHERE item_name = 'Smart LED TV' OR item_name = 'Premium Coffee Maker';

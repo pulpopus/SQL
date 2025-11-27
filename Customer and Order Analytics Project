@@ -70,4 +70,12 @@ WHERE Quantity > 2
 AND length(orderID) = 6;
 
 
+--8. Find all orderIDs in the MarSales table from the BIT_DB database where the orderID has the characters ‘16’ in the beginning, 
+  followed by one unknown character, then a ‘0’, and any number of characters for the rest.
+
+    SELECT orderID
+    FROM BIT_DB.MarSales
+    WHERE orderID LIKE '16_0%';
+
+
 
